@@ -1,0 +1,13 @@
+{
+  "name": "NewLayerWidget",
+  "label": "綠島圖層控管",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.12.0",
+  "properties": {
+    "hasConfig": false, 
+    "supportMultiInstance": true,
+    "useMapWidgetIds": true 
+  },
+  "dependency": ["jimu-arcgis"]
+}
